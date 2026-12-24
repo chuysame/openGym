@@ -45,7 +45,7 @@ services:
     labels:
       - "traefik.enable=true"
       - "traefik.docker.network=coolify"
-      - "traefik.http.routers.opengym.rule=Host(`${APP_DOMAIN}`)"
+      - "traefik.http.routers.opengym.rule=Host(`atlasgym.aaksymapermisos.online`)"
       - "traefik.http.routers.opengym.entrypoints=http"
       - "traefik.http.services.opengym.loadbalancer.server.port=80"
 
