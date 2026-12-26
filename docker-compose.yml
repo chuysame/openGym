@@ -19,7 +19,7 @@ services:
       - default
 
   web:
-    image: ghcr.io/duartesantos8/opengym-web:latest
+    #image: ghcr.io/duartesantos8/opengym-web:latest
     build:
       context: .
       dockerfile: web/Dockerfile
